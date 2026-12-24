@@ -171,4 +171,4 @@ MIT - do whatever you want with it.
 
 Built by [Nekyia Labs](https://codependentai.io). Contact: [hello@nekyialabs.com](mailto:hello@nekyialabs.com)
 
-<a href="https://ko-fi.com/codependentai"><img src="https://img.shields.io/badge/Ko--fi-Support%20Us-ff5e5b?logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
+<a href="https://ko-fi.com/nekyialabs"><img src="https://img.shields.io/badge/Ko--fi-Support%20Us-ff5e5b?logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
